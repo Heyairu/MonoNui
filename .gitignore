@@ -29,6 +29,7 @@ analysis_benchmark.json
 # Flutter / Dart / Pub
 **/doc/api/
 .dart_tool/
+lib/l10n/generated/
 .flutter-plugins
 .flutter-plugins-dependencies
 .packages
@@ -42,6 +43,7 @@ coverage/
 
 # Keep pubspec.lock under version control
 !pubspec.lock
+packages/material_ribbon/pubspec.lock
 
 # Flutter generated files
 flutter_*.png

@@ -1,0 +1,7 @@
+MonoNui includes adapted theme palettes and module layouts from Monogatari Assistant.
+
+Copyright 2025–2026 Heyairu（部屋伊琉）
+Licensed under the Apache License, Version 2.0.
+
+MonoNui includes Material Ribbon 1.3.0 with a patch for command alignment.
+See packages/material_ribbon/LICENSE for its BSD 3-Clause license.

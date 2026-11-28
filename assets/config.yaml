@@ -1,0 +1,11 @@
+# This file configures the App, which shows the information of this program.
+
+verson:
+    codename: Tea
+    major_version: v1
+    verson: 0.0.67
+    build: 67
+    stage: Alpha
+
+file:
+    verson: 1.00

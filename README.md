@@ -2,6 +2,10 @@
 
 A new Flutter project.
 
+## 專案規範
+
+[MonoNui 設計與開發規範](docs/design-development.md)涵蓋 Material Design 3、Riverpod 架構、Rust FFI 邊界與合併驗收。
+
 ## Getting Started
 
 This project is a starting point for a Flutter application.
